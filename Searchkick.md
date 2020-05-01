@@ -11,11 +11,11 @@ Searchkick is not just an basic wrapping of the `Elasticsearch DSL`, actually it
 - Auto-Reindex asynchronously with no excessive requests to the cluster and no downtime.
 
 - Search `autocomplete` made easy.
-  - A
+  - ![ac](https://user-images.githubusercontent.com/58700411/80827613-8cc32a80-8bba-11ea-9722-0d180dbd430d.png)
 
 - Custom results scoped by user.
 - Suggestions
-  - A
+  - <img width="401" alt="S" src="https://user-images.githubusercontent.com/58700411/80827822-b67c5180-8bba-11ea-8c7e-40f16b6c11d6.png">
 
 All of the above could have been done with *elasticsearch-rails* or *elasticsearch-ruby*, but the overhead on engineering and code writing for the developer would be massive.
 
